@@ -1,16 +1,105 @@
-# React + Vite
+# Smart Asset Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+The Smart Asset Management System is a web application designed to make it easier to manage company employees, assets, assignments, and maintenance activities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The frontend provides a simple and user-friendly interface where users can log in, view dashboard information, manage records, and interact with an AI Assistant.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Login & Registration:** Secure user authentication.
+- **Dashboard:** View an overview of employees, assets, and management activities.
+- **Employee Management:** Add, view, update, and delete employee details.
+- **Asset Management:** Manage company assets and their information.
+- **Asset Assignments:** Assign assets to employees and manage returns.
+- **Maintenance Management:** Track asset maintenance activities.
+- **AI Assistant:** Ask questions and get assistance through the integrated chatbot.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js – Building the user interface.
+- JavaScript – Application functionality.
+- CSS – Styling and responsive layouts.
+- Axios – Connecting with backend APIs.
+- React Router – Navigation between pages.
+- Lucide React – Icons.
+- Vite – Development server and build tool.
+
+## Project Structure
+
+```text
+SmartAsset/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/MUTHINENILAKSHMI/smart-asset-management-system.git
+```
+
+### 2. Navigate to the Frontend Folder
+
+```bash
+cd smart-asset-management-system/Frontend/SmartAsset
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+The frontend application will be available at:
+
+`http://localhost:5173`
+
+## Backend Integration
+
+The frontend communicates with the FastAPI backend using Axios.
+
+Backend API URL:
+
+`http://127.0.0.1:8000`
+
+Make sure the backend server and MySQL database are running before using the application.
+
+## Application Workflow
+
+1. Register a new account or log in.
+2. Access the dashboard.
+3. Manage employee information.
+4. Add and manage company assets.
+5. Assign assets to employees.
+6. Monitor maintenance activities.
+7. Use the AI Assistant to get information about the system.
+
+## Project Goal
+
+The main goal of this project is to simplify asset management by bringing employee details, asset tracking, assignments, and maintenance information into one place through an easy-to-use web interface.
+
+---
+
+**Developed as part of the Smart Asset Management System project.**
