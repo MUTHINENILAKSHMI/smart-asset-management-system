@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+mysql-connector-python
+python-dotenv
+pydantic[email]
+PyJWT
+pwdlib[argon2]
+google-genai
+
